@@ -4,7 +4,7 @@
   "description": "my code",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon index.js"
+    "start": "node init && nodemon index.js"
   },
   "author": "anjum",
   "license": "ISC",
